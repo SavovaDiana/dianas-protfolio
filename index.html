@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+		<title> Портфолио на Име Фамилия </title>
+		<style>
+		body{
+		    background-color:#FFFDF9;
+			}
+		.window{
+		width:85%;
+		margin:auto;
+		background-color:#ffffff;
+		}
+		h1{
+		color:white;
+		text-align:center;
+		}
+		header{
+		background-color:#88363A;
+		padding:15px;
+		
+		}
+		nav{
+		background-color:#88363A;
+		padding:15px 30px;
+		
+		}
+		footer{
+		background-color:#88363A;
+		padding:15px;
+		color: white;
+		text-align:center;
+		position:fixed;
+		bottom:0px;
+		right:0px;
+		width:100%;
+		}
+		ul{
+			list-style-type: none;
+			display: flex; /* Подрежда елементите в редица или колона */
+			flex-direction: row; /* Посока на подреждане */
+			/* gap: 50px; Разстояние между елементите */
+			align-items: center; /* Вертикално подравняване */
+		}
+
+		ul li{
+			flex: 1;
+			text-align: center; /* Хоризонтално подравняване */
+			border-left: solid white 2px;
+			border-right: solid white 2px;
+		}
+		a:link {
+			text-decoration: none;
+			color: white;
+			font-size: 18px;
+			padding: 10px;
+		}
+		a:hover,
+		a:active {
+			background-color: #bb363A;
+			color: white;
+		}
+		a:visited {
+			color: white;
+			background-color: #55363A;
+		}
+		
+		img {
+		width: 50%;
+		margin:20px;
+		border: solid white 2px;
+		border-radius: 50px 0px 50px 0px;
+		}
+		main{
+			width: 80%;               /*  по-тесен от body */
+			margin: 200px auto 0 auto; /* 200px отгоре + центриране хоризонтално */
+			display: flex;             
+			flex-direction: row;       
+			gap: 50px;                 
+			align-items: flex-start;       
+			justify-content: center;   /* центрира съдържанието вътре в main */
+			padding: 20px;             /* малко вътрешен отстъп за изглеждане */
+			}
+			
+		article{
+		flex:1;
+		transition:0.5s;				/* анимация с увеличаване на елемент от кутията flex */
+		}
+		article:hover{
+		flex:2;
+		
+		}	
+			
+		.noscrol{
+		position:fixed;
+		top:0px;
+		right:0px;
+		width:100%
+		}
+		
+                            /*стилизиране на падащо меню*/
+		
+							/* важно: родителят трябва да е позициониран */
+.dropdown {
+  position: relative;
+}
+
+							/* скрито подменю */
+.submenu {
+  display: none;
+  list-style: none;
+  padding: 30px;
+  margin: 0;
+  background: #444;
+}
+
+							/* показва се при hover */
+li:hover .submenu {
+  display: block;
+  color:white;
+  z-index:1;
+}
+
+.submenu li { 				/* разстояние между елементите от падащото меню */
+  padding: 10px;
+}
+
+
+		</style>
+	</head>
+	<body>
+	<div class="noscrol"> 
+			<!--Заглавна част-->
+			<header>
+				<h1 > Моето портфолио </h1>
+			</header>
+		
+			<!--Навигационна част-->
+			<nav>
+			 <ul>
+			    <li class="dropdown"> <!--Тук добавяме вложен списък. ОБЪРБЕТЕ ВНИМАНИЕ КЪДЕ Е ЗАТВОРЕН ТОЗИ ЕЛЕМЕНТИ НА СПИСЪКА! -->
+				        <a href="#home"> линк1 </a>  
+						    <ul class="submenu"> <!-- Тук започва падащото меню -->
+						        <li> <a href="#home"> Кино </a></li>
+						        <li> <a href="#home"> Операторство </a></li>
+						        <li> <a href="#home"> Анимационна режисура </a></li>
+								<li> <a href="#home"> Компютърна анимация </a></li>
+						    </ul> 
+				</li> <!--Тук завършва падащото меню. ОБЪРБЕТЕ ВНИМАНИЕ - тук Е ЗАТВОРЕН ЕЛЕМЕНТ от ПЪРВИ СПИСЪК! -->
+				
+				<li> <a href="#home"> линк2 </a> </li>
+				<li> <a href="#home"> линк3 </a> </li>
+				<li> <a href="#home"> линк4 </a> </li>
+				<li> <a href="#home"> линк5 </a> </li>
+				</ul>
+			</nav>
+	</div>	
+			<!--Основно съдържание на страницата /content/-->
+			<main>
+				<article> 
+						
+						<h2> 1. Заглавие от второ ниво </h2>
+						<img src="Elvis_Presley_promoting_Jailhouse_Rock.jpg"> 
+						<p> "Име на изображението" </p>
+						<p> Пояснителен текст. </p>
+				</article>
+				<article> <h2> 2. Заглавие от второ ниво </h2>
+						<img src="https://images.pexels.com/photos/3497581/pexels-photo-3497581.jpeg"> 
+						<p> "Име на изображението" </p>
+						<p> Пояснителен текст. </p>	
+				</article>
+				<article> <h2> 3. Заглавие от второ ниво </h2>
+						<img src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg"> 
+						<p> "Име на изображението" </p>
+						<p> Пояснителен текст. </p>
+						<h2> 4. Заглавие от второ ниво </h2>
+						<img src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg"> 
+						<p> "Име на изображението" </p>
+						<p> Пояснителен текст. </p>
+				</article>
+			</main>
+		
+			<!--Долна част на страницата/footer/-->
+			<footer>
+					изработил: Диана Cавова. |  Всички Права запазени ©, 2026 г. 
+								<!--За знака "запазена марка" натисни и задръж ALT 
+								    и въведи от цифровия блок на клавиатурата 0169-->
+			</footer>
+	</body>
+</html>
